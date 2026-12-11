@@ -10,7 +10,7 @@
         "id": 2,
         "titulo": "Video de naturaleza",
         "tipo": "video",
-        "archivo": "https://videos.pexels.com/video-files/856857/856857-hd_1920_1080_30fps.mp4",
+        "archivo": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
         "miniatura": null
     }
 ]
