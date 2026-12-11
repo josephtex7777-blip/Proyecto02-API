@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "titulo": "Paisaje desde Internet",
+        "tipo": "imagen",
+        "archivo": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1000",
+        "miniatura": null
+    },
+    {
+        "id": 2,
+        "titulo": "Video de naturaleza",
+        "tipo": "video",
+        "archivo": "https://videos.pexels.com/video-files/856857/856857-hd_1920_1080_30fps.mp4",
+        "miniatura": null
+    }
+]
