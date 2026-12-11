@@ -7,10 +7,10 @@
         "miniatura": null
     },
     {
-        "id": 2,
-        "titulo": "Video de naturaleza",
-        "tipo": "video",
-        "archivo": "https://www.w3schools.com/html/mov_bbb.mp4",
-        "miniatura": null
-    }
+    "id": 2,
+    "titulo": "Video de naturaleza",
+    "tipo": "video",
+    "archivo": "https://www.w3schools.com/html/mov_bbb.mp4",
+    "miniatura": null
+}
 ]
